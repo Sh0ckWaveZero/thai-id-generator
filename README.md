@@ -1,52 +1,43 @@
-# React + Vite + CRXJS
+# Thai ID Generator - Chrome Extension
 
-This template helps you quickly start developing Chrome extensions with React, TypeScript and Vite. It includes the CRXJS Vite plugin for seamless Chrome extension development.
+A sleek, dark-mode first Chrome Extension built with React, Vite, and CRXJS to generate valid Thai National ID numbers perfectly formatted for testing purposes.
 
 ## Features
 
-- React with TypeScript
-- TypeScript support
-- Vite build tool
-- CRXJS Vite plugin integration
-- Chrome extension manifest configuration
+- **Valid Thai IDS**: Generates random 13-digit Thai IDs with accurate modulo 11 checksum logic.
+- **Premium Aesthetics**: Glassmorphism design system built with custom CSS variables and CSS gradients.
+- **One-Click Copy**: Includes a smooth copy-to-clipboard functionality with success animation feedback.
+- **Modern Tech Stack**: React + TypeScript + bun + Vite + CRXJS.
 
 ## Quick Start
 
 1. Install dependencies:
 
 ```bash
-npm install
+bun install
 ```
 
 2. Start development server:
 
 ```bash
-npm run dev
+bun run dev
 ```
 
-3. Open Chrome and navigate to `chrome://extensions/`, enable "Developer mode", and load the unpacked extension from the `dist` directory.
+3. Open Chrome and navigate to `chrome://extensions/`.
+4. Enable **Developer mode** (top right corner).
+5. Click **Load unpacked** and select the `dist` directory from this project.
+6. The extension is now installed. Pin it to your toolbar to use!
 
-4. Build for production:
+## Build for Production
+
+To create an optimized production build:
 
 ```bash
-npm run build
+bun run build
 ```
 
 ## Project Structure
 
-- `src/popup/` - Extension popup UI
-- `src/content/` - Content scripts
-- `manifest.config.ts` - Chrome extension manifest configuration
-
-## Documentation
-
-- [React Documentation](https://reactjs.org/)
-- [Vite Documentation](https://vitejs.dev/)
-- [CRXJS Documentation](https://crxjs.dev/vite-plugin)
-
-## Chrome Extension Development Notes
-
-- Use `manifest.config.ts` to configure your extension
-- The CRXJS plugin automatically handles manifest generation
-- Content scripts should be placed in `src/content/`
-- Popup UI should be placed in `src/popup/`
+- `src/popup/` - Extension user interface (React components, CSS)
+- `src/lib/` - Core ID generation and checksum logic
+- `manifest.config.ts` - Chrome extension configuration
